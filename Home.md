@@ -2,7 +2,7 @@
 
 [🏠 Home](https://github.com/meongCare/meongcare-AOS/wiki/Home) - This Page
 
-[📝 Meeting Minutes](https://github.com/meongCare/meongcare-AOS/wiki/Meeting-Minutes)
+[📝 Meeting Logs](https://github.com/meongCare/meongcare-AOS/wiki/Meeting-Logs)
 
 [📚 Documentation](https://github.com/meongCare/meongcare-AOS/wiki/Documentation)
 
